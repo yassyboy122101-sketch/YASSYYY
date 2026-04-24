@@ -1,0 +1,6 @@
+{
+  "name": "SQL Schema Explorer",
+  "description": "An interactive database schema visualization and relationship explorer for school event management systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
